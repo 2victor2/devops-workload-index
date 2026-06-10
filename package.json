@@ -2,7 +2,7 @@
   "name": "devops-workload-index",
   "version": "1.0.0",
   "main": "index.js",
-  "license": "MIT",
+  "license": "GPL-3.0-or-later",
   "private": true,
   "scripts": {
     "lint": "eslint src/**/* || npm run --silent hook-errors",
